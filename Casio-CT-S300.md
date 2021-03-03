@@ -29,6 +29,14 @@ Things You need;
 
 ![Quick Access Page](https://drive.google.com/uc?id=1LKlZ9PYoAvfGAYtCF3DHxh7w6oincXfI) 
 
+4. Likewise you can setup all 25 buttons on single page to access tone quickly.
+
+![Quick Access Tones Completed Page](https://drive.google.com/uc?id=1f9PVhrUHe-3OwNyxTA7ennfv8m0qxpD4) 
+
+5. You can add multiple Quick Access pages also by clicking on the settings button found at top-right corner of the app.
+
+![Quick Access Pages](https://drive.google.com/uc?id=1eciokgs_Tw26lMtjIhfZF4vvB0Z48Ejq)
+
 # How to use Controllers
 
 # How to user Tone Dial Pad
