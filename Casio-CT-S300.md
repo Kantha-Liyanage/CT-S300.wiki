@@ -18,7 +18,7 @@ Things You need;
 ## Steps
 
 1. 
-![Quick Access Tones Select](https://drive.google.com/file/d/1ymsv_laMlOGDE73jmTkm-b3CFSBlcQ8z/view?usp=sharing)
+![Quick Access Tones Select](https://doc-0g-0k-docs.googleusercontent.com/docs/securesc/rvlqndt0n6g3mh3q33379eagr652tu7s/j5ireagmbqkgppccvfkb219hl1hn5rph/1614776100000/13769194521431257969/13769194521431257969/1ymsv_laMlOGDE73jmTkm-b3CFSBlcQ8z?e=download&authuser=0&nonce=s20jnk52v3doe&user=13769194521431257969&hash=b2uiupq7oc66dc0hju7m5c7jnfa298kb)
 
 # How to use Controllers
 
