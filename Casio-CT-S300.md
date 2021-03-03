@@ -33,10 +33,18 @@ Things You need;
 
 ![Quick Access Tones Completed Page](https://drive.google.com/uc?id=1f9PVhrUHe-3OwNyxTA7ennfv8m0qxpD4) 
 
-5. You can add multiple Quick Access pages also by clicking on the settings button found at top-right corner of the app.
+5. You can add multiple Quick Access pages also by clicking on the settings button found at top-right corner of the app. Swipe left to navigate to other Quick Access Pages.
 
 ![Quick Access Pages](https://drive.google.com/uc?id=1eciokgs_Tw26lMtjIhfZF4vvB0Z48Ejq)
 
 # How to use Controllers
 
+Swipe left until you pass all the Quick Access Pages and then you will get the Controllers page. Simply adjust the sliders to change the values.
+
+![Controllers](https://drive.google.com/uc?id=1JZVaTqayCZNPqJB1wThgpPyMvsBHHH5c)
+
 # How to user Tone Dial Pad
+
+Tone Dial Pad is the last page. You can simply dial numbers to select the corresponding tone in the keyborad.
+
+![Tone Dial Pad](https://drive.google.com/uc?id=1N_mMIhaQ2QeSsHCvu8SoJ50onM1EITqa)
