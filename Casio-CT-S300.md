@@ -18,7 +18,12 @@ Things You need;
 ## Steps
 
 1. Long press on a Quick Access button. Then you will get a popup to select a tone.
+
 ![Quick Access Tones Select](https://drive.google.com/uc?id=1ymsv_laMlOGDE73jmTkm-b3CFSBlcQ8z)
+
+2. Select a tone and then you will be prompted to select a color to be used for the Quick Access button you selected.
+
+![Quick Access Button Color Select](https://drive.google.com/uc?id=1ejbzMbSGffSBcDaYNUgt6XalgBuffM0T)
 
 # How to use Controllers
 
