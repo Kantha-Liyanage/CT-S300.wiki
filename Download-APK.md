@@ -1,1 +1,0 @@
-You can download the APK from [here](https://drive.google.com/file/d/1bxmCbiH887z9FxeADauquS339l1kBck6/view?usp=sharing).
