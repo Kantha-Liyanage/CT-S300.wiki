@@ -15,6 +15,11 @@ Things You need;
 
 # How to assign Quick Access buttons 
 
+## Steps
+
+1. 
+![Quick Access Tones Select](https://drive.google.com/file/d/1ymsv_laMlOGDE73jmTkm-b3CFSBlcQ8z/view?usp=sharing)
+
 # How to use Controllers
 
 # How to user Tone Dial Pad
