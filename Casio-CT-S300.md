@@ -25,6 +25,10 @@ Things You need;
 
 ![Quick Access Button Color Select](https://drive.google.com/uc?id=1ejbzMbSGffSBcDaYNUgt6XalgBuffM0T)
 
+3. After setting up you will be able to select the corresponding tone by clicking on the button.
+
+![Quick Access Page](https://drive.google.com/uc?id=1LKlZ9PYoAvfGAYtCF3DHxh7w6oincXfI) 
+
 # How to use Controllers
 
 # How to user Tone Dial Pad
