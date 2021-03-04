@@ -32,7 +32,7 @@ Things You need;
 
 ![Quick Access Page](https://drive.google.com/uc?id=1LKlZ9PYoAvfGAYtCF3DHxh7w6oincXfI) 
 
-4. Likewise you can setup all 25 buttons on single page to access tone quickly.
+4. Likewise you can setup all 25 buttons on single page to access tones quickly.
 
 ![Quick Access Tones Completed Page](https://drive.google.com/uc?id=1f9PVhrUHe-3OwNyxTA7ennfv8m0qxpD4) 
 
