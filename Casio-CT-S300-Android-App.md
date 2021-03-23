@@ -42,12 +42,12 @@ Things You need;
 
 # How to use Controllers
 
-Swipe left until you pass all the Quick Access Pages and then you will get the Controllers page. Simply adjust the sliders to change the values.
+Swipe left until you pass all the Quick Access Pages and then you will get the Controllers page. Simply adjust the control knobs to change the values.
 
 ![Controllers](https://drive.google.com/uc?id=12yX0ufSfiiXHJZQ8UEVsgPp9hWLd258b)
 
 # How to user Tone Dial Pad
 
-Tone Dial Pad is the last page. You can simply dial numbers to select the corresponding tone in the keyboard.
+Tone Dial Pad is the last page. You can simply dial numbers to select the corresponding tone in the keyboard. Use the Up and Down buttons to navigate.
 
 ![Tone Dial Pad](https://drive.google.com/uc?id=12xbWp6BnXWE3JbNnDWPiCrXJx8v3yJqR)
