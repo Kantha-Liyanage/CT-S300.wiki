@@ -44,7 +44,7 @@ Things You need;
 
 Swipe left until you pass all the Quick Access Pages and then you will get the Controllers page. Simply adjust the sliders to change the values.
 
-![Controllers](https://drive.google.com/uc?id=1JZVaTqayCZNPqJB1wThgpPyMvsBHHH5c)
+![Controllers](https://drive.google.com/uc?id=12yX0ufSfiiXHJZQ8UEVsgPp9hWLd258b)
 
 # How to user Tone Dial Pad
 
