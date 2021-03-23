@@ -50,4 +50,4 @@ Swipe left until you pass all the Quick Access Pages and then you will get the C
 
 Tone Dial Pad is the last page. You can simply dial numbers to select the corresponding tone in the keyboard.
 
-![Tone Dial Pad](https://drive.google.com/uc?id=1N_mMIhaQ2QeSsHCvu8SoJ50onM1EITqa)
+![Tone Dial Pad](https://drive.google.com/uc?id=12xbWp6BnXWE3JbNnDWPiCrXJx8v3yJqR)
